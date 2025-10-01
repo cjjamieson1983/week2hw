@@ -1,0 +1,61 @@
+ Today is 9/15/2025-2
+
+Class 7
+
+EC2 Basics
+
+Task == Building an Amazon Linux EC2 with a custom script, Connect to instance, Versioning Templates
+
+Template ==
+
+Steps
+
+1. Create Security Group
+2. create EC2
+3. Copy Public DNS, Make it a useable link, Post it
+4. Connect to instance
+5. Ping .8.8.8.8 then Cancel Ping
+6. Create a Template
+7. Terminate EC2
+8. Launch Instances from template
+9. Modify Version
+10. Launch Instance 
+11. Copy public DNS make it a useable link.
+12. Terminate Instance
+
+
+
+Notes-
+For links Always add Http://
+
+Ec2 are Virtual Machines or computers in the cloud
+
+Never touch outbound Rules
+
+Key Pairs allow you to connect to your instance, EC2, Server securely. Through Secure Shell SSH
+
+Always Download the CSV file when creating key pairs
+
+Run- ping 8.8.8.8 to check connection, CTRL C to end Ping
+
+1. Creating a Security group.
+	From the home screen search EC2 in the search bar. Select EC2 .
+	in the side bar, Scroll down to network and security. click security groups.		
+	Click create security group. Name Security group. Edit inbound rules Add two Rules
+		http-port=80-Anywhere IPV4
+		SSH-Port=22-Anywhere IPV4
+ .Click Create.
+2. Creating an EC2
+ 	In the sidebar, select instances. On the instance page click launch instance.
+	Name, use default Configs, Edit advanced details, create instance.
+3. Connecting to the instance through SSH-
+      From either Instance page or instance summary click connect to instance
+      Run Ping to check connectivity.
+4. Create a template. 
+  From instances, select your instance and Find the actions tab. Click it. Scroll down to image and templates.
+  Select create image from Template.
+5.Versioning-
+  In the sidebar, under Instances click Launch Templates. Select your template
+  Go up to the Actions tab, Select modify template version. Edit Version Description, and User data.
+  Then Create template.
+
